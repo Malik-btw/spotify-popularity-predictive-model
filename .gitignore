@@ -1,0 +1,21 @@
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Datasets & generated model artifacts
+data/
+models/
+
+# Secrets, keys, and environment files
+.env
+.env.*
+*.pem
+*.key
+kaggle.json
+
+# OS / editor / logs
+.DS_Store
+.ipynb_checkpoints/
+*.log
