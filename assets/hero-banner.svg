@@ -3,27 +3,27 @@
   <desc id="hero-desc">Banner for the Spotify Track Popularity Predictor showing 90,920 clean tracks, 114 genres, R squared 0.513, and 48.3 percent lower MAE than the mean baseline, accompanied by subtle animated equalizer bars.</desc>
   <defs>
     <linearGradient id="bg-grad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#181818"/>
-      <stop offset="65%" stop-color="#141414"/>
-      <stop offset="100%" stop-color="#101a13"/>
+      <stop offset="0%" stop-color="#161522"/>
+      <stop offset="65%" stop-color="#13121e"/>
+      <stop offset="100%" stop-color="#171324"/>
     </linearGradient>
     <radialGradient id="emerald-glow" cx="84%" cy="46%" r="42%">
-      <stop offset="0%" stop-color="#1DB954" stop-opacity="0.16"/>
-      <stop offset="60%" stop-color="#1DB954" stop-opacity="0.04"/>
-      <stop offset="100%" stop-color="#1DB954" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#cba6f7" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#cba6f7" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#cba6f7" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="eq-grad" x1="0" y1="1" x2="0" y2="0">
-      <stop offset="0%" stop-color="#14833b"/>
-      <stop offset="55%" stop-color="#1DB954"/>
-      <stop offset="100%" stop-color="#3be477"/>
+      <stop offset="0%" stop-color="#7e57c2"/>
+      <stop offset="55%" stop-color="#cba6f7"/>
+      <stop offset="100%" stop-color="#d4bfff"/>
     </linearGradient>
     <linearGradient id="accent-line" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#1DB954" stop-opacity="0.95"/>
-      <stop offset="55%" stop-color="#1DB954" stop-opacity="0.35"/>
-      <stop offset="100%" stop-color="#1DB954" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#cba6f7" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#cba6f7" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#cba6f7" stop-opacity="0"/>
     </linearGradient>
     <filter id="card-shadow" x="-4%" y="-6%" width="108%" height="116%">
-      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.45"/>
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0b0a10" flood-opacity="0.45"/>
     </filter>
     <style>
       .eq-static { display: none; }
@@ -31,21 +31,21 @@
         .eq-animated { display: none; }
         .eq-static { display: inline; }
       }
-      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 29px; font-weight: 700; fill: #f5f5f5; letter-spacing: -0.4px; }
-      .kicker { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #1DB954; letter-spacing: 1.4px; }
-      .tagline { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 400; fill: #b3b3b3; }
-      .pill-text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #f5f5f5; }
-      .pill-muted { fill: #b3b3b3; font-weight: 500; }
-      .pill-accent { fill: #1ed760; }
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 29px; font-weight: 700; fill: #cdd6f4; letter-spacing: -0.4px; }
+      .kicker { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #cba6f7; letter-spacing: 1.4px; }
+      .tagline { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 400; fill: #a6adc8; }
+      .pill-text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #cdd6f4; }
+      .pill-muted { fill: #a6adc8; font-weight: 500; }
+      .pill-accent { fill: #b4befe; }
     </style>
   </defs>
 
-  <rect x="8" y="8" width="848" height="189" rx="14" fill="url(#bg-grad)" stroke="#2a2a2a" stroke-width="1" filter="url(#card-shadow)"/>
+  <rect x="8" y="8" width="848" height="189" rx="14" fill="url(#bg-grad)" stroke="#313244" stroke-width="1" filter="url(#card-shadow)"/>
   <rect x="9" y="9" width="846" height="187" rx="13" fill="url(#emerald-glow)"/>
   <rect x="34" y="9" width="260" height="2" rx="1" fill="url(#accent-line)"/>
 
   <!-- Subtle left play-signal dot and kicker -->
-  <circle cx="40" cy="43" r="4" fill="#1DB954"/>
+  <circle cx="40" cy="43" r="4" fill="#cba6f7"/>
   <text x="52" y="47" class="kicker">MACHINE LEARNING · REGRESSION PIPELINE</text>
 
   <!-- Title and tagline -->
@@ -54,16 +54,16 @@
 
   <!-- KPI pill strip -->
   <g transform="translate(36, 138)">
-    <rect x="0" y="0" width="154" height="32" rx="16" fill="#222222" stroke="#303030" stroke-width="1"/>
+    <rect x="0" y="0" width="154" height="32" rx="16" fill="#1e1d2d" stroke="#383a4f" stroke-width="1"/>
     <text x="77" y="20" text-anchor="middle" class="pill-text">90,920 <tspan class="pill-muted">Clean Tracks</tspan></text>
 
-    <rect x="164" y="0" width="106" height="32" rx="16" fill="#222222" stroke="#303030" stroke-width="1"/>
+    <rect x="164" y="0" width="106" height="32" rx="16" fill="#1e1d2d" stroke="#383a4f" stroke-width="1"/>
     <text x="217" y="20" text-anchor="middle" class="pill-text">114 <tspan class="pill-muted">Genres</tspan></text>
 
-    <rect x="280" y="0" width="100" height="32" rx="16" fill="#1b2b20" stroke="#1DB954" stroke-opacity="0.45" stroke-width="1"/>
+    <rect x="280" y="0" width="100" height="32" rx="16" fill="#221b35" stroke="#cba6f7" stroke-opacity="0.45" stroke-width="1"/>
     <text x="330" y="20" text-anchor="middle" class="pill-text"><tspan class="pill-muted">R²</tspan> <tspan class="pill-accent">0.513</tspan></text>
 
-    <rect x="390" y="0" width="122" height="32" rx="16" fill="#1b2b20" stroke="#1DB954" stroke-opacity="0.45" stroke-width="1"/>
+    <rect x="390" y="0" width="122" height="32" rx="16" fill="#221b35" stroke="#cba6f7" stroke-opacity="0.45" stroke-width="1"/>
     <text x="451" y="20" text-anchor="middle" class="pill-text"><tspan class="pill-accent">-48.3%</tspan> <tspan class="pill-muted">MAE</tspan></text>
   </g>
 

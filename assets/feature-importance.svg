@@ -3,15 +3,15 @@
   <desc id="imp-desc">Horizontal bar chart on a linear scale showing validation RMSE increase when each feature is shuffled (n_repeats=3): artists +6.183, primary_artist +2.996, track_genre +0.794, instrumentalness +0.071, duration_ms +0.051, acousticness +0.045, danceability +0.032. Footnote notes artist_count is +0.004.</desc>
   <defs>
     <linearGradient id="imp-top" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#179443"/>
-      <stop offset="100%" stop-color="#1ed760"/>
+      <stop offset="0%" stop-color="#9a6fe8"/>
+      <stop offset="100%" stop-color="#b4befe"/>
     </linearGradient>
     <linearGradient id="imp-mid" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#16803c"/>
-      <stop offset="100%" stop-color="#1DB954"/>
+      <stop offset="0%" stop-color="#885fd1"/>
+      <stop offset="100%" stop-color="#cba6f7"/>
     </linearGradient>
     <filter id="imp-shadow" x="-4%" y="-6%" width="108%" height="116%">
-      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#000000" flood-opacity="0.4"/>
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0b0a10" flood-opacity="0.4"/>
     </filter>
     <style>
       .bar-static { display: none; }
@@ -19,19 +19,19 @@
         .bar-animated { display: none; }
         .bar-static { display: inline; }
       }
-      .heading { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #f5f5f5; }
-      .sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11px; fill: #b3b3b3; }
-      .feat { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 12px; font-weight: 600; fill: #e6e6e6; }
-      .feat-muted { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 12px; font-weight: 500; fill: #b3b3b3; }
-      .val { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 12px; font-weight: 600; fill: #1ed760; }
-      .val-muted { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 12px; font-weight: 500; fill: #b3b3b3; }
-      .axis-tick { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 10px; fill: #808080; }
-      .footnote { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11px; fill: #9a9a9a; }
+      .heading { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #cdd6f4; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11px; fill: #a6adc8; }
+      .feat { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 12px; font-weight: 600; fill: #bac2de; }
+      .feat-muted { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 12px; font-weight: 500; fill: #a6adc8; }
+      .val { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 12px; font-weight: 600; fill: #b4befe; }
+      .val-muted { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 12px; font-weight: 500; fill: #a6adc8; }
+      .axis-tick { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 10px; fill: #6c7086; }
+      .footnote { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 11px; fill: #9399b2; }
     </style>
   </defs>
 
   <!-- Outer card -->
-  <rect x="8" y="8" width="848" height="234" rx="14" fill="#181818" stroke="#2a2a2a" stroke-width="1" filter="url(#imp-shadow)"/>
+  <rect x="8" y="8" width="848" height="234" rx="14" fill="#161522" stroke="#313244" stroke-width="1" filter="url(#imp-shadow)"/>
 
   <!-- Header -->
   <text x="32" y="34" class="heading">Permutation Feature Importance</text>
@@ -39,10 +39,10 @@
 
   <!-- Chart area: x=178 to x=748 (width = 570px, scale 0 to 6.5 -> 87.692 px per unit) -->
   <!-- Vertical gridlines -->
-  <line x1="178" y1="50" x2="178" y2="200" stroke="#2e2e2e" stroke-width="1"/>
-  <line x1="353.4" y1="50" x2="353.4" y2="200" stroke="#242424" stroke-width="1" stroke-dasharray="3,3"/>
-  <line x1="528.8" y1="50" x2="528.8" y2="200" stroke="#242424" stroke-width="1" stroke-dasharray="3,3"/>
-  <line x1="704.2" y1="50" x2="704.2" y2="200" stroke="#242424" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="178" y1="50" x2="178" y2="200" stroke="#35364a" stroke-width="1"/>
+  <line x1="353.4" y1="50" x2="353.4" y2="200" stroke="#242235" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="528.8" y1="50" x2="528.8" y2="200" stroke="#242235" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="704.2" y1="50" x2="704.2" y2="200" stroke="#242235" stroke-width="1" stroke-dasharray="3,3"/>
 
   <!-- Axis tick labels -->
   <text x="178" y="213" text-anchor="middle" class="axis-tick">+0</text>
@@ -52,7 +52,7 @@
 
   <!-- Row 1: artists = +6.183 -> 542.2 -->
   <text x="166" y="65" text-anchor="end" class="feat">artists</text>
-  <rect x="178" y="54" width="570" height="14" rx="7" fill="#222222"/>
+  <rect x="178" y="54" width="570" height="14" rx="7" fill="#1e1d2d"/>
   <g class="bar-animated">
     <rect x="178" y="54" width="542.2" height="14" rx="7" fill="url(#imp-top)">
       <animate attributeName="width" values="0;542.2" dur="0.95s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
@@ -65,7 +65,7 @@
 
   <!-- Row 2: primary_artist = +2.996 -> 262.7 -->
   <text x="166" y="86" text-anchor="end" class="feat">primary_artist</text>
-  <rect x="178" y="75" width="570" height="14" rx="7" fill="#222222"/>
+  <rect x="178" y="75" width="570" height="14" rx="7" fill="#1e1d2d"/>
   <g class="bar-animated">
     <rect x="178" y="75" width="262.7" height="14" rx="7" fill="url(#imp-mid)">
       <animate attributeName="width" values="0;262.7" dur="0.9s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
@@ -78,66 +78,66 @@
 
   <!-- Row 3: track_genre = +0.794 -> 69.6 -->
   <text x="166" y="107" text-anchor="end" class="feat">track_genre</text>
-  <rect x="178" y="96" width="570" height="14" rx="7" fill="#222222"/>
+  <rect x="178" y="96" width="570" height="14" rx="7" fill="#1e1d2d"/>
   <g class="bar-animated">
-    <rect x="178" y="96" width="69.6" height="14" rx="7" fill="#1DB954" opacity="0.82">
+    <rect x="178" y="96" width="69.6" height="14" rx="7" fill="#cba6f7" opacity="0.82">
       <animate attributeName="width" values="0;69.6" dur="0.85s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
     </rect>
   </g>
   <g class="bar-static">
-    <rect x="178" y="96" width="69.6" height="14" rx="7" fill="#1DB954" opacity="0.82"/>
+    <rect x="178" y="96" width="69.6" height="14" rx="7" fill="#cba6f7" opacity="0.82"/>
   </g>
   <text x="832" y="107" text-anchor="end" class="val">+0.794</text>
 
   <!-- Row 4: instrumentalness = +0.071 -> 6.2 -->
   <text x="166" y="128" text-anchor="end" class="feat-muted">instrumentalness</text>
-  <rect x="178" y="117" width="570" height="14" rx="7" fill="#222222"/>
+  <rect x="178" y="117" width="570" height="14" rx="7" fill="#1e1d2d"/>
   <g class="bar-animated">
-    <rect x="178" y="117" width="6.2" height="14" rx="3.1" fill="#3b9f60">
+    <rect x="178" y="117" width="6.2" height="14" rx="3.1" fill="#a98bf5">
       <animate attributeName="width" values="0;6.2" dur="0.75s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
     </rect>
   </g>
   <g class="bar-static">
-    <rect x="178" y="117" width="6.2" height="14" rx="3.1" fill="#3b9f60"/>
+    <rect x="178" y="117" width="6.2" height="14" rx="3.1" fill="#a98bf5"/>
   </g>
   <text x="832" y="128" text-anchor="end" class="val-muted">+0.071</text>
 
   <!-- Row 5: duration_ms = +0.051 -> 4.5 -->
   <text x="166" y="149" text-anchor="end" class="feat-muted">duration_ms</text>
-  <rect x="178" y="138" width="570" height="14" rx="7" fill="#222222"/>
+  <rect x="178" y="138" width="570" height="14" rx="7" fill="#1e1d2d"/>
   <g class="bar-animated">
-    <rect x="178" y="138" width="4.5" height="14" rx="2.25" fill="#3b9f60">
+    <rect x="178" y="138" width="4.5" height="14" rx="2.25" fill="#a98bf5">
       <animate attributeName="width" values="0;4.5" dur="0.75s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
     </rect>
   </g>
   <g class="bar-static">
-    <rect x="178" y="138" width="4.5" height="14" rx="2.25" fill="#3b9f60"/>
+    <rect x="178" y="138" width="4.5" height="14" rx="2.25" fill="#a98bf5"/>
   </g>
   <text x="832" y="149" text-anchor="end" class="val-muted">+0.051</text>
 
   <!-- Row 6: acousticness = +0.045 -> 3.9 -->
   <text x="166" y="170" text-anchor="end" class="feat-muted">acousticness</text>
-  <rect x="178" y="159" width="570" height="14" rx="7" fill="#222222"/>
+  <rect x="178" y="159" width="570" height="14" rx="7" fill="#1e1d2d"/>
   <g class="bar-animated">
-    <rect x="178" y="159" width="3.9" height="14" rx="1.95" fill="#3b9f60">
+    <rect x="178" y="159" width="3.9" height="14" rx="1.95" fill="#a98bf5">
       <animate attributeName="width" values="0;3.9" dur="0.75s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
     </rect>
   </g>
   <g class="bar-static">
-    <rect x="178" y="159" width="3.9" height="14" rx="1.95" fill="#3b9f60"/>
+    <rect x="178" y="159" width="3.9" height="14" rx="1.95" fill="#a98bf5"/>
   </g>
   <text x="832" y="170" text-anchor="end" class="val-muted">+0.045</text>
 
   <!-- Row 7: danceability = +0.032 -> 2.8 -->
   <text x="166" y="191" text-anchor="end" class="feat-muted">danceability</text>
-  <rect x="178" y="180" width="570" height="14" rx="7" fill="#222222"/>
+  <rect x="178" y="180" width="570" height="14" rx="7" fill="#1e1d2d"/>
   <g class="bar-animated">
-    <rect x="178" y="180" width="2.8" height="14" rx="1.4" fill="#3b9f60">
+    <rect x="178" y="180" width="2.8" height="14" rx="1.4" fill="#a98bf5">
       <animate attributeName="width" values="0;2.8" dur="0.75s" fill="freeze" calcMode="spline" keySplines="0.22 1 0.36 1"/>
     </rect>
   </g>
   <g class="bar-static">
-    <rect x="178" y="180" width="2.8" height="14" rx="1.4" fill="#3b9f60"/>
+    <rect x="178" y="180" width="2.8" height="14" rx="1.4" fill="#a98bf5"/>
   </g>
   <text x="832" y="191" text-anchor="end" class="val-muted">+0.032</text>
 
